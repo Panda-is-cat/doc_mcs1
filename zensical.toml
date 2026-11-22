@@ -1,0 +1,131 @@
+[project]
+site_url = "https://panda-is-cat.github.io/doc_mcs1/"
+site_name = "MC 模组服模组指南"
+site_description = "MC 模组服务器（Minecraft 1.21.1 · NeoForge）玩家模组指南：轻量玩法与辅助工具的用法、默认键位与命令速查，科技模组入门教程推荐。"
+site_author = "MC 模组服"
+copyright = "© 2026 MC 模组服 · 基于 <a href=\"https://zensical.org\">Zensical</a> 构建，文档内容以服务器安装的模组版本为准"
+
+repo_url = "https://github.com/Panda-is-cat/doc_mcs1"
+repo_name = "Panda-is-cat/doc_mcs1"
+edit_uri = "edit/arena/ff1965cd-doc-mcs1/docs/"
+
+nav = [
+  { "首页" = "index.md" },
+  { "开始使用" = [
+    { "安装与加入游戏" = "guide/install.md" },
+    { "常见问题（FAQ）" = "guide/faq.md" },
+  ] },
+  { "轻量玩法" = [
+    { "烟花苦力怕 Creeper Firework" = "light/creeper-firework.md" },
+    { "传送石碑 Waystones" = "light/waystones.md" },
+    { "精妙背包 Sophisticated Backpacks" = "light/sophisticated-backpacks.md" },
+    { "PatPat 摸摸头" = "light/patpat.md" },
+  ] },
+  { "辅助工具" = [
+    { "JEI 配方查看" = "tools/jei.md" },
+    { "玉 Jade 信息显示" = "tools/jade.md" },
+    { "待办列表 TodoList" = "tools/todolist.md" },
+    { "What Are They Up To" = "tools/what-are-they-up-to.md" },
+    { "Chat Heads 聊天头像" = "tools/chat-heads.md" },
+    { "WAY: Where Are You?" = "tools/way.md" },
+    { "储物抽屉 Storage Drawers" = "tools/storage-drawers.md" },
+    { "床单 BedSheet（假人）" = "tools/bedsheet.md" },
+    { "垃圾槽 TrashSlot" = "tools/trashslot.md" },
+  ] },
+  { "其他模组" = [
+    { "saddlebackport 鞍配方回归" = "other/saddlebackport.md" },
+    { "tut-core 服务器管理" = "other/tut-core.md" },
+  ] },
+  { "科技模组" = [
+    { "机械动力 Create" = "tech/create.md" },
+    { "机械动力：航空学 Create Aeronautics" = "tech/aeronautics.md" },
+  ] },
+  { "附录" = [
+    { "完整模组一览" = "appendix/mod-list.md" },
+    { "前置与依赖关系" = "appendix/dependencies.md" },
+    { "默认键位与操作速查" = "appendix/keybinds.md" },
+    { "命令速查" = "appendix/commands.md" },
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+logo = "assets/logo.png"
+favicon = "assets/logo.png"
+language = "zh"
+features = [
+  "announce.dismiss",
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.instant.progress",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "切换到亮色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "green"
+accent = "light green"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到暗色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "green"
+accent = "lime"
+toggle.icon = "lucide/moon"
+toggle.name = "切换到跟随系统"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Panda-is-cat/doc_mcs1"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}
