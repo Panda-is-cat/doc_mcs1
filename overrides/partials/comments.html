@@ -1,0 +1,21 @@
+<!-- Giscus 评论区：仅当页面 Front Matter 含 comments: true 时显示。
+     启用前需在 GitHub 仓库开启 Discussions、安装 Giscus App，
+     并把下方 data-repo-id / data-category / data-category-id 换成 giscus.app/zh-CN 生成的真实值。 -->
+{% if page.meta.comments %}
+<h2 id="__comments">讨论<span class="headerlink" onclick="window.location.hash='__comments'">¶</span></h2>
+<script src="https://giscus.app/client.js"
+  data-repo="Panda-is-cat/doc_mcs1"
+  data-repo-id="REPLACE_WITH_REPO_ID"
+  data-category="Documentation Comments"
+  data-category-id="REPLACE_WITH_CATEGORY_ID"
+  data-mapping="pathname"
+  data-strict="0"
+  data-reactions-enabled="1"
+  data-emit-metadata="0"
+  data-input-position="top"
+  data-theme="preferred_color_scheme"
+  data-lang="zh-CN"
+  crossorigin="anonymous"
+  async>
+</script>
+{% endif %}

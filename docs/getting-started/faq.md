@@ -1,5 +1,10 @@
 ---
 description: 安装失败、进不去、冲突闪退等常见问题的排查方法。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
 # 常见问题（FAQ）
@@ -25,7 +30,7 @@ description: 安装失败、进不去、冲突闪退等常见问题的排查方�
     | Sable | 机械动力：航空学（物理引擎） |
     | Curios | 饰品栏；让背包穿在背上 |
 
-    「客户端必装压缩包」中已包含全部前置，直接用最新压缩包即可。详见 [前置与依赖关系](../appendix/dependencies.md)。
+    「客户端必装压缩包」中已包含全部前置，直接用最新压缩包即可。详见 [前置与依赖关系](../reference/dependencies.md)。
 
 ??? question "游戏能进，但一加入服务器就断开 / 超时"
     1. 检查网络与服务器地址（向管理员确认地址和端口）；

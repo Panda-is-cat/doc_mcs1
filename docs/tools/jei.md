@@ -1,5 +1,11 @@
 ---
 description: JEI（Just Enough Items）配方查看——R/U 键位、搜索语法、自动填充与收藏。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🔍 JEI 配方查看

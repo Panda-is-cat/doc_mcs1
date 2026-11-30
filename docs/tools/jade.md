@@ -1,5 +1,11 @@
 ---
 description: 玉 Jade——屏幕上方的信息 HUD，指向方块/生物显示血量、容器内容、作物信息等。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🔍 玉 Jade 信息显示

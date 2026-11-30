@@ -1,5 +1,10 @@
 ---
 description: tut-core——仅服务端运行的登录凭证与服务器管理模组，玩家无需操作。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
 # 🔐 tut-core 服务器管理

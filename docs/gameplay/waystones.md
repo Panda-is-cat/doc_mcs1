@@ -1,5 +1,11 @@
 ---
 description: 传送石碑 Waystones——合法传送，激活石碑、合成回城石与卷轴，跨维传送与经验消耗规则。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🗿 传送石碑 Waystones
@@ -12,7 +18,7 @@ description: 传送石碑 Waystones——合法传送，激活石碑、合成回
 | 分类 | 轻量玩法 |
 | 提议人 | pic |
 | 下载 | [Modrinth](https://modrinth.com/mod/waystones) |
-| 前置 | [Balm](../appendix/dependencies.md) |
+| 前置 | [Balm](../reference/dependencies.md) |
 | 相关 | [Waystones × Sable 兼容模组](https://modrinth.com/mod/waystones-sable)（已装，可在航空学物理结构上使用石碑） |
 
 ## 它是什么

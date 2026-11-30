@@ -1,5 +1,11 @@
 ---
 description: Chat Heads——聊天消息前显示说话玩家的头像，纯客户端，无需配置即可工作。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🗣️ Chat Heads 聊天头像

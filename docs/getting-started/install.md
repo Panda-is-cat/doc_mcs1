@@ -1,5 +1,10 @@
 ---
 description: 如何安装 NeoForge 1.21.1 与客户端必装模组包，加入 MC 模组服。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
 # 安装与加入游戏
@@ -39,9 +44,9 @@ description: 如何安装 NeoForge 1.21.1 与客户端必装模组包，加入 M
 | --- | --- | --- |
 | [机械动力 Create](../tech/create.md) | 自动化科技 | — |
 | [机械动力：航空学](../tech/aeronautics.md) | 物理载具/飞行器 | Sable、Create |
-| [烟花苦力怕](../light/creeper-firework.md) | 苦力怕无害化 | — |
-| [传送石碑 Waystones](../light/waystones.md) | 传送网络 | Balm |
-| [精妙背包](../light/sophisticated-backpacks.md) | 背包与升级 | Sophisticated Core |
+| [烟花苦力怕](../gameplay/creeper-firework.md) | 苦力怕无害化 | — |
+| [传送石碑 Waystones](../gameplay/waystones.md) | 传送网络 | Balm |
+| [精妙背包](../gameplay/sophisticated-backpacks.md) | 背包与升级 | Sophisticated Core |
 | [JEI](../tools/jei.md) | 配方查看 | — |
 | [待办列表](../tools/todolist.md) | 游戏内待办 | — |
 | [What Are They Up To](../tools/what-are-they-up-to.md) | 看见其他玩家状态 | CoroUtil |
@@ -66,7 +71,7 @@ description: 如何安装 NeoForge 1.21.1 与客户端必装模组包，加入 M
 | --- | --- |
 | [玉 Jade](../tools/jade.md) | 准星指向方块/生物的信息显示 |
 | [垃圾槽 TrashSlot](../tools/trashslot.md) | 背包右下角删除物品的槽位 |
-| [PatPat](../light/patpat.md) | ++shift++ + 右键摸头任何生物 |
+| [PatPat](../gameplay/patpat.md) | ++shift++ + 右键摸头任何生物 |
 | [床单 BedSheet](../tools/bedsheet.md) | 假人 & Carpet 技术测试命令 |
 | 锂 Lithium | 游戏逻辑优化 |
 | 现代化修复 ModernFix | 修复已知 Bug，全面优化 |

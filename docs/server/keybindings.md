@@ -1,5 +1,10 @@
 ---
 description: 默认键位与鼠标操作速查表——Waystones、JEI、Jade、背包、WAY、TodoList 等全部按键。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
 # ⌨️ 默认键位与操作速查

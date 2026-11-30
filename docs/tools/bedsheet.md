@@ -1,5 +1,11 @@
 ---
 description: 床单 BedSheet——Carpet Mod 的 NeoForge 移植，假人 /player 命令与 /tick 加速测试。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🛏️ 床单 BedSheet（假人假命令）

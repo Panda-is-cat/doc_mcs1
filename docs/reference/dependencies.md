@@ -1,5 +1,10 @@
 ---
 description: 前置与依赖关系图：哪些模组依赖哪些库，装了之后能获得什么能力。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
 # 🔗 前置与依赖关系

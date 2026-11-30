@@ -1,5 +1,11 @@
 ---
 description: 机械动力：航空学 Create Aeronautics——Sable 物理引擎上的飞艇与载具，推荐教程与入门路线。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🎈 机械动力：航空学 Create Aeronautics
@@ -12,7 +18,7 @@ description: 机械动力：航空学 Create Aeronautics——Sable 物理引擎
 | 分类 | 科技（物理 / 载具） |
 | 提议人 | pic |
 | 下载 | [Modrinth](https://modrinth.com/mod/create-aeronautics) |
-| 前置 | [Sable](../appendix/dependencies.md)、[Create](create.md) |
+| 前置 | [Sable](../reference/dependencies.md)、[Create](create.md) |
 | 运行位置 | 客户端 + 服务端 |
 
 ## 这是什么
@@ -55,7 +61,7 @@ description: 机械动力：航空学 Create Aeronautics——Sable 物理引擎
 - **Sodium 0.8.12+** 需要 Aeronautics **1.3.0+** 才能兼容；
 - **Iris 光影**加载部分光影会出现视觉问题，属已知现象；
 - Create 与**重写光照渲染引擎**的优化模组冲突，一般有专用兼容 mod（例如 Sable 专用：<https://www.curseforge.com/minecraft/mc-mods/scalable-lux-x-sable-compat>）；
-- 想在飞艇上装**传送石碑**：服务器已装 [Waystones × Sable](../light/waystones.md) 兼容模组；
+- 想在飞艇上装**传送石碑**：服务器已装 [Waystones × Sable](../gameplay/waystones.md) 兼容模组；
 - 涉及大量物理运算，大型飞艇对服务器性能有影响——**建造请征得管理员同意，测试请选空旷区域**。
 
 !!! tip "思索（Ponder）就是内置教程"
