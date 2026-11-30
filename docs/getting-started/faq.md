@@ -114,7 +114,7 @@ comments: true
     - 图标变橙色 = 已开启。想找维护内容，去 [服务器机制](../server/index.md) 对应页面后再开开关即可。
 
 ??? question "页面底部的「讨论」区能用吗？"
-    每个页面都有评论区（基于 GitHub Discussions 的 giscus）。如果显示「评论区即将上线」，说明仓库侧配置还没完成——目前可以直接去仓库 [Issue](https://github.com/Panda-is-cat/doc_mcs1/issues/new/choose) 反馈。
+    每个页面都有评论区（基于 GitHub Discussions 的 giscus），需要 **GitHub 账号**登录后才能发言。页面与讨论按路径关联；遇到 bug 或错误内容，优先用 [Issue](https://github.com/Panda-is-cat/doc_mcs1/issues/new/choose) 反馈。
 
 ## 求助渠道
 
