@@ -7,19 +7,20 @@ copyright = "© 2026 MC 模组服 · 基于 <a href=\"https://zensical.org\">Zen
 
 repo_url = "https://github.com/Panda-is-cat/doc_mcs1"
 repo_name = "Panda-is-cat/doc_mcs1"
-edit_uri = "edit/arena/ff1965cd-doc-mcs1/docs/"
+edit_uri = "edit/main/docs/"
 
 nav = [
   { "首页" = "index.md" },
   { "开始使用" = [
-    { "安装与加入游戏" = "guide/install.md" },
-    { "常见问题（FAQ）" = "guide/faq.md" },
+    { "安装与加入游戏" = "getting-started/install.md" },
+    { "常见问题（FAQ）" = "getting-started/faq.md" },
   ] },
-  { "轻量玩法" = [
-    { "烟花苦力怕 Creeper Firework" = "light/creeper-firework.md" },
-    { "传送石碑 Waystones" = "light/waystones.md" },
-    { "精妙背包 Sophisticated Backpacks" = "light/sophisticated-backpacks.md" },
-    { "PatPat 摸摸头" = "light/patpat.md" },
+  { "玩法指南" = [
+    { "玩法路线图" = "gameplay/index.md" },
+    { "传送石碑 Waystones" = "gameplay/waystones.md" },
+    { "精妙背包 Sophisticated Backpacks" = "gameplay/sophisticated-backpacks.md" },
+    { "烟花苦力怕 Creeper Firework" = "gameplay/creeper-firework.md" },
+    { "PatPat 摸摸头" = "gameplay/patpat.md" },
   ] },
   { "辅助工具" = [
     { "JEI 配方查看" = "tools/jei.md" },
@@ -32,28 +33,48 @@ nav = [
     { "床单 BedSheet（假人）" = "tools/bedsheet.md" },
     { "垃圾槽 TrashSlot" = "tools/trashslot.md" },
   ] },
-  { "其他模组" = [
-    { "saddlebackport 鞍配方回归" = "other/saddlebackport.md" },
-    { "tut-core 服务器管理" = "other/tut-core.md" },
-  ] },
-  { "科技模组" = [
+  { "科技" = [
     { "机械动力 Create" = "tech/create.md" },
+    { "专题：第一条自动化生产线" = "tech/first-line.md" },
     { "机械动力：航空学 Create Aeronautics" = "tech/aeronautics.md" },
   ] },
-  { "附录" = [
-    { "完整模组一览" = "appendix/mod-list.md" },
-    { "前置与依赖关系" = "appendix/dependencies.md" },
-    { "默认键位与操作速查" = "appendix/keybinds.md" },
-    { "命令速查" = "appendix/commands.md" },
+  { "服务器机制" = [
+    { "总览" = "server/index.md" },
+    { "命令速查" = "server/commands.md" },
+    { "默认键位速查" = "server/keybindings.md" },
+    { "特殊配方与规则" = "server/custom-recipes.md" },
+    { "服务器规则" = "server/rules.md" },
+  ] },
+  { "速查资料" = [
+    { "完整模组一览" = "reference/mod-list.md" },
+    { "前置与依赖关系" = "reference/dependencies.md" },
+    { "术语表" = "reference/glossary.md" },
+    { "其他模组" = [
+      { "saddlebackport 鞍配方回归" = "other/saddlebackport.md" },
+      { "tut-core 服务器管理" = "other/tut-core.md" },
+    ] },
+  ] },
+  { "更新日志" = "changelog/index.md" },
+  { "参与贡献" = "contribute/index.md" },
+  { "🛠 运维文档" = [
+    { "运维首页" = "https://panda-is-cat.github.io/doc_mcs1/ops/" },
+    { "部署与发布" = "https://panda-is-cat.github.io/doc_mcs1/ops/deployment/" },
+    { "配置说明" = "https://panda-is-cat.github.io/doc_mcs1/ops/configuration/" },
+    { "备份与恢复" = "https://panda-is-cat.github.io/doc_mcs1/ops/backup/" },
+    { "故障排查" = "https://panda-is-cat.github.io/doc_mcs1/ops/troubleshooting/" },
+    { "模组管理" = "https://panda-is-cat.github.io/doc_mcs1/ops/mod-management/" },
+    { "权限与命令" = "https://panda-is-cat.github.io/doc_mcs1/ops/permissions/" },
   ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/ops-toggle.js"]
 
 [project.theme]
 logo = "assets/logo.png"
 favicon = "assets/logo.png"
 language = "zh"
+custom_dir = "overrides"
 features = [
   "announce.dismiss",
   "content.action.edit",
@@ -69,6 +90,7 @@ features = [
   "navigation.instant.progress",
   "navigation.path",
   "navigation.sections",
+  "navigation.tabs",
   "navigation.top",
   "navigation.tracking",
   "search.highlight",

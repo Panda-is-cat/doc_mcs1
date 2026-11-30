@@ -1,5 +1,11 @@
 ---
 description: "WAY: Where Are You?——按 M 键高亮显示其他玩家的位置、距离与名称，含完整 /way 命令。"
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 📍 WAY: Where Are You?

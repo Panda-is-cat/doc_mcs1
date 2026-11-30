@@ -1,5 +1,11 @@
 ---
 description: 储物抽屉 Storage Drawers——大批量分类存储，容量升级、钥匙工具与控制器网络。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🗄️ 储物抽屉 Storage Drawers

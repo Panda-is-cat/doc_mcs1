@@ -1,94 +1,96 @@
 ---
-description: MC 模组服务器（Minecraft 1.21.1 · NeoForge）玩家模组指南——轻量玩法、辅助工具、科技模组与常用命令键位速查。
+description: "MC 模组服玩家指南——探索模组、掌握玩法、了解服务器（Minecraft 1.21.1 · NeoForge）。"
+tags:
+  - 首页
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
 ---
 
-# MC 模组服模组指南 📖
+# MC 模组服指南 📖
 
 <div class="banner-hero" markdown>
 ![MC 模组服世界横幅](assets/banner.png)
 </div>
 
-欢迎来到模组服！这里是服务器已安装模组的**玩家向使用指南**，涵盖：
+**探索模组、掌握玩法、了解服务器。** Minecraft 1.21.1 · NeoForge
 
-- **怎么用**：每个模组是什么、怎么打开、怎么操作
-- **默认键位**：常用默认按键一览（均可在游戏内「选项 → 控制」中修改）
-- **命令**：玩家和管理员可以用哪些命令
-- **坑与提示**：兼容性、配置项、常见问题
+## 我想做什么？
+
+<div class="grid cards" markdown>
+
+-   🚪 **加入服务器**
+
+    ***
+
+    安装 NeoForge 与必装模组、解决进服问题
+
+    [→ 安装与加入游戏](getting-started/install.md) · [常见问题](getting-started/faq.md)
+
+-   🎮 **了解模组**
+
+    ***
+
+    轻量玩法、辅助工具、科技模组怎么用
+
+    [→ 玩法指南](gameplay/index.md) · [完整模组一览](reference/mod-list.md)
+
+-   🤖 **学习自动化**
+
+    ***
+
+    机械动力入门到第一条生产线
+
+    [→ 玩法路线图](gameplay/index.md) · [机械动力 Create](tech/create.md)
+
+-   🔍 **查找资料**
+
+    ***
+
+    配方、键位、命令、术语速查
+
+    [→ 键位速查](server/keybindings.md) · [命令速查](server/commands.md) · [术语表](reference/glossary.md)
+
+</div>
+
+## 热门专题
+
+| 专题 | 适合 | 入口 |
+| --- | --- | --- |
+| 🗿 从任意石碑自由穿梭 | 所有玩家 | [传送石碑 Waystones](gameplay/waystones.md) |
+| 🎒 让背包自动拾取、进食、熔炼 | 所有玩家 | [精妙背包](gameplay/sophisticated-backpacks.md) |
+| 🏭 第一条自动化生产线 | 想学 Create 的人 | [专题教程](tech/first-line.md) |
+| 📦 大批量分类存储 | 仓鼠 / 产线玩家 | [储物抽屉](tools/storage-drawers.md) |
+
+## 最近更新
+
+- 2026-11-22 · 文档站 2.0：首页改任务入口、新增玩法路线图、术语表、贡献指南、运维模式开关与运维站（[更新日志](changelog/index.md)）
+- 2026-11-22 · 文档站首发：覆盖服务器全部 30 个模组
+
+## 这是什么 / 怎么读
+
+本文档是**玩家向知识库**，内容来自服务器实装的模组组合（《MC服务器模组列表》），覆盖：
+
+| 部分 | 内容 |
+| --- | --- |
+| [开始使用](getting-started/install.md) | 安装、加入、FAQ |
+| [玩法指南](gameplay/index.md) | 传送、背包、烟花苦力怕等「怎么玩」 |
+| [辅助工具](tools/jei.md) | JEI、Jade、待办列表等「怎么查怎么做」 |
+| [科技模组](tech/create.md) | Create 与航空学：推荐教程与入门路线 |
+| [服务器机制](server/index.md) | 本服与单人不同的规则、机制与速查 |
+| [速查资料](reference/mod-list.md) | 模组一览、依赖关系、术语表 |
+| [参与贡献](contribute/index.md) | 报告错误、建议修改、提交 PR |
 
 !!! info "服务器环境"
     - **游戏版本**：Minecraft **1.21.1**
     - **模组加载器**：**NeoForge**
-    - **网络**：服务器与客户端均需安装对应版本的模组（详见 [安装与加入游戏](guide/install.md)）
-    - **模组来源**：以运维维护的《MC服务器模组列表》为准，本文档中的下载链接均保持一致
-
-## 快速开始
-
-1. 按照 [安装与加入游戏](guide/install.md) 装好 **NeoForge 1.21.1** 和**客户端必装模组**；
-2. 进服后按 ++r++ 试试 JEI 查配方，打开背包看看精妙背包的升级；
-3. 想去更远的地方？先去村里找找 **传送石碑**，合成一个**回城石**（见 [传送石碑](light/waystones.md)）；
-4. 遇到问题先看 [常见问题](guide/faq.md)，再找管理员。
-
-## 按需查阅
-
-<div class="grid cards" markdown>
-
--   🌱 **轻量玩法**
-
-    ***
-
-    不改变核心玩法、但能让游戏体验大幅提升的模组：苦力怕烟花、传送石碑、精妙背包、摸摸头……
-
-    [→ 传送石碑 Waystones](light/waystones.md)
-
--   🧰 **辅助工具**
-
-    ***
-
-    JEI 配方查看、Jade 信息显示、储物抽屉、假人、待办列表等实用工具，含键位与命令详解。
-
-    [→ JEI 配方查看](tools/jei.md)
-
--   🏭 **科技模组**
-
-    ***
-
-    机械动力（Create）与机械动力：航空学——体量较大，这里只给出精选的推荐教程与入门路径。
-
-    [→ 机械动力 Create](tech/create.md)
-
--   📚 **附录速查**
-
-    ***
-
-    完整模组一览、前置与依赖关系图、默认键位速查、命令速查——打印出来贴在显示器旁边。
-
-    [→ 默认键位速查](appendix/keybinds.md)
-
-</div>
-
-## 这份文档怎么读
-
-本文档按模组在服务器中的定位分为四类，每篇文章结构一致，便于快速定位：
-
-| 部分 | 内容 | 适合谁 |
-| --- | --- | --- |
-| [轻量玩法](light/creeper-firework.md) | 玩法向模组的使用方法、配方与键位 | 所有玩家 |
-| [辅助工具](tools/jei.md) | 工具向模组的键位、命令、配置 | 所有玩家 |
-| [科技模组](tech/create.md) | 推荐教程链接与入门路线 | 想深入工业/物理玩法的玩家 |
-| [附录](appendix/mod-list.md) | 完整清单、依赖、键位与命令速查 | 所有玩家 / 管理员 |
+    - 优化 / 库 / 兼容类模组无需玩家操作，[仅列出不展开](reference/mod-list.md#optimization)
 
 !!! tip "文档约定"
-    - 按键写法：<kbd>B</kbd>、++ctrl+f++ 表示组合键，小键盘按键写作「小键盘 0」等。
-    - 命令以 `/` 开头，例如 `/way opt-out`；带 `<尖括号>` 的是占位参数，需要替换为实际值。
-    - 「默认键位」以各模组当前版本默认为准，**你可以也应该在按键设置里改成顺手的键**。
-    - 标有 <span class="tag-required">必装</span> 的模组客户端不装会**进不去**；标有 <span class="tag-optional">可选</span> 的缺了也能玩。
+    - ++ctrl+f++ 是组合键；小键盘按键写作「小键盘 0」
+    - 命令以 `/` 开头；`<尖括号>` 需要替换为实际值
+    - <span class="tag-required">必装</span> = 缺了进不去；<span class="tag-optional">可选</span> = 缺了也能玩；<span class="tag-server">仅服务端</span> = 玩家不需要安装
+    - 页面底部（部分页面）有 **Giscus 讨论区**，登录 GitHub 即可交流
 
-## 优化 / 库 / 兼容类模组说明
-
-这部分模组**无需玩家操作**，文档不逐一介绍，仅在附录中列出：
-
-- **优化类**（锂、ModernFix、FerriteCore 等）：自动生效，装了就行；
-- **库 / 前置类**（Balm、Curios、CoroUtil、Sophisticated Core、Sable）：被其他模组依赖，随必装包一起安装；
-- **兼容类**（Waystones × Sable）：修复两个模组间的冲突，必装包中已包含。
-
-详见 [前置与依赖关系](appendix/dependencies.md) 和 [完整模组一览](appendix/mod-list.md)。
+!!! note "🛠 运维模式"
+    页面右下角有 **「运维模式」开关**：开启后侧边栏显示运维文档入口（部署、配置、备份、故障排查）。不做任何认证，玩家想看也完全可以——只是默认隐藏，避免刷屏。

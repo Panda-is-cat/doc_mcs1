@@ -1,5 +1,11 @@
 ---
 description: 垃圾槽 TrashSlot——背包右下角的删除槽位，保留最后一件删除的物品用于反悔。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🗑️ 垃圾槽 TrashSlot
@@ -12,7 +18,7 @@ description: 垃圾槽 TrashSlot——背包右下角的删除槽位，保留最
 | 分类 | 辅助工具 |
 | 提议人 | pic |
 | 下载 | [Modrinth](https://modrinth.com/mod/trashslot) |
-| 前置 | [Balm](../appendix/dependencies.md)（**必须**） |
+| 前置 | [Balm](../reference/dependencies.md)（**必须**） |
 
 ## 它是什么
 

@@ -1,5 +1,11 @@
 ---
 description: 机械动力 Create——本服科技主线，这里只给出精选推荐教程与入门路线。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # ⚙️ 机械动力 Create
@@ -45,7 +51,7 @@ description: 机械动力 Create——本服科技主线，这里只给出精选
 
 - 本服使用 **1.21.1 + NeoForge**，Create 在 1.21.1 **只有 NeoForge 版本**（Fabric 不支持 1.21.1）；
 - ⚠ Create 与其他模组冲突最多的类别是**重写光照渲染引擎**的优化类客户端模组——一般会有专用的兼容 mod 解决（本服的 Sable 物理引擎同理）；
-- 遇到崩溃先看 [常见问题（FAQ）](../guide/faq.md)。
+- 遇到崩溃先看 [常见问题（FAQ）](../getting-started/faq.md)。
 
 ## 进服后的第一台机器（入门路线）
 

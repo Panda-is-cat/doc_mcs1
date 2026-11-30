@@ -1,0 +1,107 @@
+# 运维站构建配置：与玩家站同一仓库，部署到 /doc_mcs1/ops/
+# 差异仅：站点名、site_url、docs 目录、配色点缀、运维模式默认开启。
+
+[project]
+site_url = "https://panda-is-cat.github.io/doc_mcs1/ops/"
+site_name = "MC 模组服指南 · 运维"
+site_description = "MC 模组服务器（Minecraft 1.21.1 · NeoForge）运维文档：部署、配置、备份、故障排查、模组管理。"
+site_author = "MC 模组服"
+copyright = "© 2026 MC 模组服 · 运维内部文档，禁止写入任何密钥/凭证 · 基于 <a href=\"https://zensical.org\">Zensical</a> 构建"
+
+repo_url = "https://github.com/Panda-is-cat/doc_mcs1"
+repo_name = "Panda-is-cat/doc_mcs1"
+edit_uri = "edit/main/ops/"
+
+docs_dir = "ops"
+site_dir = "site-ops"
+
+nav = [
+  { "运维首页" = "index.md" },
+  { "部署与发布" = "deployment.md" },
+  { "配置说明" = "configuration.md" },
+  { "备份与恢复" = "backup.md" },
+  { "故障排查" = "troubleshooting.md" },
+  { "模组管理" = "mod-management.md" },
+  { "权限与命令" = "permissions.md" },
+  { "← 返回玩家指南" = "https://panda-is-cat.github.io/doc_mcs1/" },
+]
+
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = ["javascripts/ops-default-on.js", "javascripts/ops-toggle.js"]
+
+[project.theme]
+logo = "https://panda-is-cat.github.io/doc_mcs1/assets/logo.png"
+favicon = "https://panda-is-cat.github.io/doc_mcs1/assets/logo.png"
+language = "zh"
+features = [
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.instant.progress",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "search.suggest",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "切换到亮色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "orange"
+accent = "amber"
+toggle.icon = "lucide/sun"
+toggle.name = "切换到暗色模式"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "orange"
+accent = "amber"
+toggle.icon = "lucide/moon"
+toggle.name = "切换到跟随系统"
+
+[[project.extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/Panda-is-cat/doc_mcs1"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

@@ -1,5 +1,11 @@
 ---
 description: 待办列表 TodoList——游戏内待办清单，支持项目分类、团队任务与 /todo 命令。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # ✅ 待办列表 TodoList

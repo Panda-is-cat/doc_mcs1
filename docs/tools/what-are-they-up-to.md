@@ -1,5 +1,11 @@
 ---
 description: What Are They Up To（WATU）——看见其他玩家在打字、开界面、挂机，需要 CoroUtil。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 👀 What Are They Up To？
@@ -12,7 +18,7 @@ description: What Are They Up To（WATU）——看见其他玩家在打字、�
 | 分类 | 辅助工具 |
 | 提议人 | pic |
 | 下载 | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/what-are-they-up-to) · [Modrinth](https://modrinth.com/mod/what-are-they-up-to) |
-| 前置 | [CoroUtil](../appendix/dependencies.md)（**必须**） |
+| 前置 | [CoroUtil](../reference/dependencies.md)（**必须**） |
 | 运行位置 | 客户端 + 服务端（本服两端均已安装） |
 
 ## 它是什么

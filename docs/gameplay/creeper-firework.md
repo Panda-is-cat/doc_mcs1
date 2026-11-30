@@ -1,5 +1,11 @@
 ---
 description: 烟花苦力怕 Creeper Firework——苦力怕爆炸变烟花，可配置破坏与损伤行为。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🧨 烟花苦力怕 Creeper Firework

@@ -1,5 +1,11 @@
 ---
 description: 精妙背包 Sophisticated Backpacks——最好的背包，升级系统详解与默认键位。
+tags:
+  - 文档
+mc_version: "1.21.1"
+last_verified: 2026-11-22
+doc_status: verified
+comments: true
 ---
 
 # 🎒 精妙背包 Sophisticated Backpacks
@@ -12,8 +18,8 @@ description: 精妙背包 Sophisticated Backpacks——最好的背包，升级�
 | 分类 | 轻量玩法 |
 | 提议人 | pic |
 | 下载 | [Modrinth](https://modrinth.com/mod/sophisticated-backpacks) |
-| 前置 | [Sophisticated Core](../appendix/dependencies.md) |
-| 联动 | 装了 [Curios](../appendix/dependencies.md) 可穿在背上（服务器已装） |
+| 前置 | [Sophisticated Core](../reference/dependencies.md) |
+| 联动 | 装了 [Curios](../reference/dependencies.md) 可穿在背上（服务器已装） |
 
 ## 它是什么
 
