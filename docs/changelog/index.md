@@ -21,6 +21,7 @@ comments: true
 - 交互改为**顶栏图标按钮**（与明暗模式切换同风格），取代右下角悬浮开关
 - 修复 `/doc_mcs1/ops/` 全站 404：不再构建第二个站点、不再有部署期合并步骤，GitHub Actions 恢复为单构建
 - 全部页面开放 Giscus 评论（`comments: true`）—— 评论需在 GitHub 仓库安装 [giscus 应用](https://github.com/apps/giscus) 并开启 Discussions，详见[参与贡献](../contribute/index.md)
+- Giscus 评论主题不再跟随系统（`preferred_color_scheme`），而是**跟随站内明暗切换**：亮色→light、暗色→dark，切换即时同步且不刷新页面
 - 版本号改用 1.1 / 1.2 编号（此前更新日志误用 2.0）
 - 所有页面 `last_verified` 统一为 2026-11-30
 

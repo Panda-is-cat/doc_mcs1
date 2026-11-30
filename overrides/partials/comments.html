@@ -3,7 +3,9 @@
      当前配置状态（2026-11-30，已启用）：
      - 仓库 Discussions 已开启（仓库管理员操作）；
      - Giscus GitHub App 已安装并授权本仓库；
-     - data-repo-id / data-category-id 均已填写（评论分类：General）。
+     - data-repo-id / data-category-id 均已填写（评论分类：General）；
+     - data-theme="light" 只是初始值，实际主题由 extra_javascript 里的 giscus-theme.js
+       按本站 <body data-md-color-scheme="default|slate"> 自动改写并 postMessage 同步。
 
      如需更换评论分类：打开 https://giscus.app/zh-CN 生成新配置，
      只修改下方 giscus_category / giscus_category_id 两个 set 语句即可。 -->
@@ -31,7 +33,7 @@
   data-reactions-enabled="1"
   data-emit-metadata="0"
   data-input-position="top"
-  data-theme="preferred_color_scheme"
+  data-theme="light"
   data-lang="zh-CN"
   crossorigin="anonymous"
   async>
