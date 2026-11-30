@@ -3,8 +3,9 @@ description: 安装失败、进不去、冲突闪退等常见问题的排查方�
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 常见问题（FAQ）
@@ -101,6 +102,19 @@ doc_status: verified
 
 ??? question "聊天头像显示的人不对"
     Chat Heads 识别聊天发送者失败时，把发送者识别模式改为 **Heuristic only**（设置里可选）。注意这可能把某些消息的头像弄错，这是已知代价。另：Chat Heads **不兼容较新版本的 OptiFine**，请使用本服推荐的优化方案。
+
+## 文档本身
+
+??? question "顶部那个 🛠 按钮是做什么的？"
+    那是本站的 **运维模式开关**（和明暗模式切换在一起）：
+
+    - **点一下开启**：当前页面就地切换为**维护视角**——配置细节、备份、排错、部署等技术内容替换掉玩家版说明（同一目录树、同一页面）；
+    - **再点一下关闭**：切回玩家视角，状态保存在你的浏览器里；
+    - **不做任何认证**：玩家点开也完全可以，只是默认关闭，避免刷屏；
+    - 图标变橙色 = 已开启。想找维护内容，去 [服务器机制](../server/index.md) 对应页面后再开开关即可。
+
+??? question "页面底部的「讨论」区能用吗？"
+    每个页面都有评论区（基于 GitHub Discussions 的 giscus）。如果显示「评论区即将上线」，说明仓库侧配置还没完成——目前可以直接去仓库 [Issue](https://github.com/Panda-is-cat/doc_mcs1/issues/new/choose) 反馈。
 
 ## 求助渠道
 

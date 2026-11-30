@@ -3,7 +3,7 @@ description: 传送石碑 Waystones——合法传送，激活石碑、合成回
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

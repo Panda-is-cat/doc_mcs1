@@ -5,7 +5,7 @@ tags:
   - 自动化
   - 教程
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: draft
 comments: true
 ---

@@ -3,8 +3,9 @@ description: 前置与依赖关系图：哪些模组依赖哪些库，装了之�
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 🔗 前置与依赖关系

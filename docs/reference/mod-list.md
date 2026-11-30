@@ -2,8 +2,9 @@
 description: "服务器全部模组的完整清单：分类、功能、运行位置、前置与下载链接。"
 tags: [速查, 模组清单]
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 📋 完整模组一览

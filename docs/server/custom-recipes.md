@@ -4,8 +4,9 @@ tags:
   - 服务器机制
   - 配方
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: needs-review
+comments: true
 ---
 
 # 🍳 特殊配方与规则

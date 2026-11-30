@@ -1,13 +1,33 @@
 <!-- Giscus 评论区：仅当页面 Front Matter 含 comments: true 时显示。
-     启用前需在 GitHub 仓库开启 Discussions、安装 Giscus App，
-     并把下方 data-repo-id / data-category / data-category-id 换成 giscus.app/zh-CN 生成的真实值。 -->
+
+     配置说明（启用前请完整阅读）：
+     1. 仓库 Settings → General → Features → 勾选 Discussions（需管理员操作）；
+     2. 安装 Giscus GitHub App 并授权本仓库：https://github.com/apps/giscus ；
+     3. 在 Discussions 中建立一个分类（如「Documentation Comments」）；
+     4. 打开 https://giscus.app/zh-CN 生成配置；
+     5. 把生成的 data-category / data-category-id 填入下方（data-repo-id 已填好）。
+
+     data-repo-id 是公开的仓库标识，可以放心提交；
+     data-category-id 仍是占位符时，页面会显示「评论区即将上线」提示而不是报错的 Giscus 组件。 -->
 {% if page.meta.comments %}
+{% set giscus_repo = "Panda-is-cat/doc_mcs1" %}
+{% set giscus_repo_id = "R_kgDOV3NpDw" %}
+{% set giscus_category = "Documentation Comments" %}
+{% set giscus_category_id = "REPLACE_WITH_CATEGORY_ID" %}
+
 <h2 id="__comments">讨论<span class="headerlink" onclick="window.location.hash='__comments'">¶</span></h2>
+
+{% if giscus_category_id[:12] == "REPLACE_WITH" %}
+<div class="admonition note">
+  <p class="admonition-title">评论区即将上线</p>
+  <p>本页评论功能已启用，但仓库还没有完成 Giscus 配置：需要开启 Discussions、安装 <a href="https://github.com/apps/giscus">giscus GitHub App</a>，并替换 <code>overrides/partials/comments.html</code> 中的 <code>data-category-id</code>。配置完成前可先去 <a href="https://github.com/Panda-is-cat/doc_mcs1/issues/new/choose">Issue</a> 反馈问题。</p>
+</div>
+{% else %}
 <script src="https://giscus.app/client.js"
-  data-repo="Panda-is-cat/doc_mcs1"
-  data-repo-id="REPLACE_WITH_REPO_ID"
-  data-category="Documentation Comments"
-  data-category-id="REPLACE_WITH_CATEGORY_ID"
+  data-repo="{{ giscus_repo }}"
+  data-repo-id="{{ giscus_repo_id }}"
+  data-category="{{ giscus_category }}"
+  data-category-id="{{ giscus_category_id }}"
   data-mapping="pathname"
   data-strict="0"
   data-reactions-enabled="1"
@@ -18,4 +38,5 @@
   crossorigin="anonymous"
   async>
 </script>
+{% endif %}
 {% endif %}

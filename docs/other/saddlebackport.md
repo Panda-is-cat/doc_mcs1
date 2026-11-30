@@ -3,8 +3,9 @@ description: saddlebackport——把新版本的鞍配方带回 1.21.1，安装�
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 🐎 saddlebackport 鞍配方回归

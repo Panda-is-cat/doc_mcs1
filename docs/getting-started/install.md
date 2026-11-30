@@ -3,8 +3,9 @@ description: 如何安装 NeoForge 1.21.1 与客户端必装模组包，加入 M
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 安装与加入游戏

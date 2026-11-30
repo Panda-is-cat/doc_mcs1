@@ -3,7 +3,7 @@ description: 垃圾槽 TrashSlot——背包右下角的删除槽位，保留最
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

@@ -3,5 +3,3 @@
 .cache/
 __pycache__/
 *.pyc
-/site-ops/
-/site-preview/
