@@ -3,7 +3,7 @@ description: 烟花苦力怕 Creeper Firework——苦力怕爆炸变烟花，�
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

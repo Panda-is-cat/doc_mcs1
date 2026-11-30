@@ -3,7 +3,7 @@ description: 玉 Jade——屏幕上方的信息 HUD，指向方块/生物显示
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

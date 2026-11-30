@@ -3,8 +3,9 @@ description: "参与贡献——反馈问题、建议修改、正式投稿，三
 tags:
   - 贡献
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
+comments: true
 ---
 
 # 🤝 参与贡献
@@ -20,7 +21,7 @@ doc_status: verified
 | **三级 · 正式贡献** | Fork → 改 → PR，维护者审核 | 需要 | [正式 PR 流程](#level-3) |
 
 !!! tip "评论 ≠ 反馈 ≠ 贡献"
-    页面底部（部分页面）有 **Giscus 评论区**——适合讨论玩法、提问；发现**事实错误**请走 Issue；想**直接改内容**走「编辑此页」。三者各司其职，别让评论区变成错误堆积场。
+    每个页面底部都有 **Giscus 评论区**——适合讨论玩法、提问；发现**事实错误**请走 Issue；想**直接改内容**走「编辑此页」。三者各司其职，别让评论区变成错误堆积场。
 
 ## 一级 · 反馈问题 {#level-1}
 
@@ -100,9 +101,9 @@ comments: true
 description: 页面一句话描述
 tags: [轻量玩法, 传送]
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified     # draft / needs-review / verified / outdated / archived
-comments: true           # 部分页面开启 Giscus 评论
+comments: true           # 全站页面均开启 Giscus 评论
 ---
 ```
 
@@ -118,19 +119,20 @@ comments: true           # 部分页面开启 Giscus 评论
 
 ## 评论与讨论（Giscus）
 
-部分页面底部接入了 [Giscus](https://giscus.app/)（基于 GitHub Discussions）：
+每个页面底部都已接入 [Giscus](https://giscus.app/)（基于 GitHub Discussions）：
 
 - 需要 **GitHub 登录**后才能评论；
 - 页面与 Discussion 按 **`pathname`** 关联——改页面路径会丢失评论关联，改动前请想好；
-- 配置位于 `overrides/partials/comments.html`，未启用时评论区不显示（不影响页面）。
+- 配置位于 `overrides/partials/comments.html`；`data-repo-id` 已填好，`data-category-id` 仍是占位符——**配置完成前页面会显示「评论区即将上线」提示**而不是报错的 Giscus 组件；
+- 每个页面底部都会渲染评论区（全站 `comments: true`），GitHub 侧配置完成后自动变成可用的 Giscus 讨论区。
 
-### 启用步骤（维护者操作）
+### 启用步骤（维护者操作，需仓库管理员权限）
 
-1. 仓库 **Settings → General → Features** 勾选 **Discussions**；
-2. 仓库 **Settings → Apps → Giscus**（或安装 <https://github.com/apps/giscus>），授权本仓库；
-3. 在 Discussions 建一个分类 `Documentation Comments`（或用 announcements/Q&A）；
+1. 仓库 **Settings → General → Features** 勾选 **Discussions**（注意：本仓库的自动化 token 没有权限开启，必须人工勾选）；
+2. 安装 Giscus GitHub App 并授权本仓库：<https://github.com/apps/giscus>——**「giscus is not installed on this repository」报错就是缺这一步**；
+3. 在 Discussions 建一个分类 `Documentation Comments`；
 4. 打开 <https://giscus.app/zh-CN>，填仓库名与分类，生成配置；
-5. 把生成的 `data-repo-id`、`data-category`、`data-category-id` 填入 `overrides/partials/comments.html`；
+5. 把生成的 `data-category`、`data-category-id` 填入 `overrides/partials/comments.html`（`data-repo-id` 已预填）；
 6. 提交并部署，评论区即生效。
 
 ### 匿名身份方案（设计说明）
@@ -148,5 +150,5 @@ comments: true           # 部分页面开启 Giscus 评论
 
 - CI：PR 触发 `zensical build --clean` 构建检查（见 README 中的工作流）；不合并未通过构建的 PR；
 - 内容准确性由维护者人工审核（配方、版本、截图）；
-- 合并到 `main` 后自动部署到 GitHub Pages（两个站点：玩家站 `/`、运维站 `/ops/`）；
+- 合并到 `main` 后自动部署到 GitHub Pages（单站点，`/doc_mcs1/`）；
 - 服务器模组大版本更新时，维护者会批量检查 `last_verified` 超过 6 个月的页面。

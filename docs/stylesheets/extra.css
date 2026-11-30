@@ -1,3 +1,5 @@
+/* MC 模组服指南 · 自定义样式 */
+
 /* 首页横幅 */
 .banner-hero {
   border-radius: 0.8rem;
@@ -75,54 +77,47 @@
   color: #ffb74d;
 }
 
-/* ============ 运维模式开关 ============ */
+/* ============ 运维模式（双视角内容块） ============ */
 
-/* 默认隐藏玩家站导航中的运维入口（含顶部 Tabs 与侧边栏），
-   仅当 html.ops-mode 时显示 */
-html:not(.ops-mode) .md-nav__item:has(> .md-nav__link[href*="doc_mcs1/ops/"]),
-html:not(.ops-mode) .md-nav__item--nested:has(a[href*="doc_mcs1/ops/"]),
-html:not(.ops-mode) .md-tabs__item:has(a[href*="doc_mcs1/ops/"]) {
-  display: none !important;
+/* 默认显示玩家版；开启运维模式后隐藏玩家版、显示运维版 */
+.ops-only {
+  display: none;
 }
 
-/* 开关按钮：固定在右下角 */
-.ops-toggle {
-  position: fixed;
-  right: 1rem;
-  bottom: 1.6rem;
-  z-index: 1000;
-  padding: 0.4rem 0.9rem;
-  border-radius: 2rem;
-  border: 1px solid rgba(255, 152, 0, 0.6);
-  background: rgba(255, 248, 225, 0.92);
-  color: #b45309;
-  font-size: 0.78rem;
-  font-weight: 700;
+html.ops-mode .player-only {
+  display: none;
+}
+
+html.ops-mode .ops-only {
+  display: block;
+}
+
+/* 顶部栏运维模式开关：与明暗切换按钮同风格（注入为 .md-header__button.md-icon） */
+button.ops-mode-toggle {
   cursor: pointer;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.25);
-  backdrop-filter: blur(4px);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  position: relative;
+  background: none;
+  border: none;
+  color: var(--md-header-fg-color, inherit);
+  opacity: 0.75;
+  transition: opacity 0.15s ease, transform 0.15s ease;
 }
 
-.ops-toggle:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+button.ops-mode-toggle:hover {
+  opacity: 1;
+  transform: translateY(-1px);
 }
 
-html.ops-mode .ops-toggle {
+html.ops-mode button.ops-mode-toggle {
+  opacity: 1;
+  color: #ffab40;
+}
+
+html.ops-mode button.ops-mode-toggle::after {
+  content: "";
+  position: absolute;
+  inset: auto 0.35rem 0.3rem;
+  height: 2px;
   background: #ff9800;
-  border-color: #ff9800;
-  color: #3e2723;
-}
-
-[data-md-color-scheme="slate"] .ops-toggle {
-  background: rgba(66, 41, 2, 0.9);
-  color: #ffb74d;
-  border-color: rgba(255, 152, 0, 0.5);
-}
-
-[data-md-color-scheme="slate"] html.ops-mode .ops-toggle,
-[data-md-color-scheme="slate"].ops-mode .ops-toggle {
-  background: #ff9800;
-  color: #3e2723;
+  border-radius: 2px;
 }

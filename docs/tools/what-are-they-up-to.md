@@ -3,7 +3,7 @@ description: What Are They Up To（WATU）——看见其他玩家在打字、�
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

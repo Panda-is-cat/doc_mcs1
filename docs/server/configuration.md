@@ -1,14 +1,31 @@
 ---
-description: "服务端配置说明——配置文件位置、各模组配置项、命令型配置与注意事项。"
-tags:
-  - 运维
-  - 配置
+description: "服务端配置文件逐项说明——Waystones / Drawers / Sable / WATU 等（维护视角）。"
+tags: [服务器机制, 配置]
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: needs-review
+comments: true
 ---
 
 # ⚙️ 配置说明
+
+<div class="player-only" markdown>
+
+本页介绍**服务端配置**，对大多数玩家来说「它存在、本服改过什么」就够了：
+
+- 本服的苦力怕爆炸**不破坏方块**（Creeper Firework 配置）；
+- 传送有**经验消耗**：同维度按距离 1 级/100 格，跨维度固定 27 级；传送板与全局石碑免费；
+- 储物抽屉单格容量与升级倍率**以服务器配置为准**；
+- 航空学飞艇的**最大方块数与蜂蜜胶范围**由服务器设定上限。
+
+!!! info "想看配置的技术细节？"
+    点顶部（明暗切换旁边）的 **🛠 图标** 开启运维模式，本页会就地显示完整配置文档。
+
+</div>
+
+<div class="ops-only" markdown>
+
+<span class="tag-ops">运维视角</span>
 
 所有配置位于服务端 `config/` 目录（`.minecraft/config/`），修改后**通常需要重启**生效。修改前先备份（见 [备份与恢复](backup.md)）。
 
@@ -45,10 +62,10 @@ min_xp_cost(0) / max_xp_cost(27)
 ```
 
 - 修改经验消耗 → 改第一、二行；
-- 想让传送免费 → `multiply_xp_cost(0)` 无条件加一行（不推荐，破坏平衡）；
+- 想让传送免费 → 无条件加 `multiply_xp_cost(0)`（不推荐，破坏平衡）；
 - 完整条件语法见官方 [Warp Rules](https://mods.twelveiterations.com/minecraft/waystones/1.21.1/guides/warp-rules)。
 
-管理命令（OP）：`/waystones activate|forget|place|list|gui|twinbound|cooldown …`，详见 [玩家文档 · 命令速查](https://panda-is-cat.github.io/doc_mcs1/server/commands/)。
+管理命令（OP）：`/waystones activate|forget|place|list|gui|twinbound|cooldown …`，详见 [命令速查](commands.md)。
 
 ### Creeper Firework（苦力怕）
 
@@ -96,7 +113,7 @@ JEI 作弊模式应只给 OP/创造模式；生存玩家不得获得该权限（
 
 ### WAY（位置共享）
 
-管理员命令见 [玩家文档 · 命令速查](https://panda-is-cat.github.io/doc_mcs1/server/commands/)。常用：
+管理员命令见 [命令速查](commands.md)。常用：
 
 - `/way admin seeAll true`：演示/活动时临时全员可见；
 - `/way admin forceOpt-in true`：禁用 opt-out（活动服用，平时不建议）；
@@ -104,7 +121,7 @@ JEI 作弊模式应只给 OP/创造模式；生存玩家不得获得该权限（
 
 ### tut-core（登录凭证）
 
-仅服务端运行，处理登录凭证与服务器管理。**凭证与配置严禁外传**；忘记轮换流程请找服主，本仓库不含任何密钥。
+仅服务端运行，处理登录凭证与服务器管理。**凭证与配置严禁外传**；轮换流程找服主，本仓库不含任何密钥。
 
 ### 优化类模组的说明
 
@@ -119,4 +136,6 @@ JEI 作弊模式应只给 OP/创造模式；生存玩家不得获得该权限（
 2. 备份生产服相关配置；
 3. 停机窗口修改并重启；
 4. 观察 15 分钟（TPS、内存、玩家反馈）；
-5. 在 [更新日志](https://panda-is-cat.github.io/doc_mcs1/changelog/) 记录影响玩家的变更。
+5. 在 [更新日志](../changelog/index.md) 记录影响玩家的变更。
+
+</div>

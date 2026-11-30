@@ -3,7 +3,7 @@ description: PatPat 摸摸头——Shift+右键摸任何生物，安装即用。
 tags:
   - 文档
 mc_version: "1.21.1"
-last_verified: 2026-11-22
+last_verified: 2026-11-30
 doc_status: verified
 comments: true
 ---

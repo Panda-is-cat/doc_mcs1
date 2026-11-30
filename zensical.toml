@@ -1,7 +1,7 @@
 [project]
 site_url = "https://panda-is-cat.github.io/doc_mcs1/"
 site_name = "MC 模组服模组指南"
-site_description = "MC 模组服务器（Minecraft 1.21.1 · NeoForge）玩家模组指南：轻量玩法与辅助工具的用法、默认键位与命令速查，科技模组入门教程推荐。"
+site_description = "MC 模组服务器（Minecraft 1.21.1 · NeoForge）知识库：玩家向模组指南（用法、命令、键位、玩法路线）+ 顶栏 🛠 按钮原地切换的运维/维护视角（配置、备份、排错、部署）。"
 site_author = "MC 模组服"
 copyright = "© 2026 MC 模组服 · 基于 <a href=\"https://zensical.org\">Zensical</a> 构建，文档内容以服务器安装的模组版本为准"
 
@@ -44,6 +44,12 @@ nav = [
     { "默认键位速查" = "server/keybindings.md" },
     { "特殊配方与规则" = "server/custom-recipes.md" },
     { "服务器规则" = "server/rules.md" },
+    { "配置说明" = "server/configuration.md" },
+    { "模组管理" = "server/mod-management.md" },
+    { "备份与恢复" = "server/backup.md" },
+    { "故障排查" = "server/troubleshooting.md" },
+    { "权限管理" = "server/permissions.md" },
+    { "部署与发布" = "server/deployment.md" },
   ] },
   { "速查资料" = [
     { "完整模组一览" = "reference/mod-list.md" },
@@ -56,15 +62,6 @@ nav = [
   ] },
   { "更新日志" = "changelog/index.md" },
   { "参与贡献" = "contribute/index.md" },
-  { "🛠 运维文档" = [
-    { "运维首页" = "https://panda-is-cat.github.io/doc_mcs1/ops/" },
-    { "部署与发布" = "https://panda-is-cat.github.io/doc_mcs1/ops/deployment/" },
-    { "配置说明" = "https://panda-is-cat.github.io/doc_mcs1/ops/configuration/" },
-    { "备份与恢复" = "https://panda-is-cat.github.io/doc_mcs1/ops/backup/" },
-    { "故障排查" = "https://panda-is-cat.github.io/doc_mcs1/ops/troubleshooting/" },
-    { "模组管理" = "https://panda-is-cat.github.io/doc_mcs1/ops/mod-management/" },
-    { "权限与命令" = "https://panda-is-cat.github.io/doc_mcs1/ops/permissions/" },
-  ] },
 ]
 
 extra_css = ["stylesheets/extra.css"]
