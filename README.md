@@ -50,7 +50,7 @@ zensical serve
 
 ## 部署（GitHub Pages）
 
-**本仓库的自动化授权没有 `workflows` 权限**，`.github/workflows/docs.yml` 需由有权限的账号通过网页添加或手动提交。单站点工作流如下（v1.1 起不再需要第二次构建与合并步骤）：
+工作流 `.github/workflows/docs.yml` 已随单站点版本添加（v1.1 起不再需要第二次构建与合并步骤）：
 
 ```yaml
 name: Documentation
@@ -100,5 +100,5 @@ python3 scripts/generate_mod_list.py --write   # 重新生成 docs/reference/mod
 
 - 页面元数据规范（`mc_version` / `last_verified` / `doc_status` / `comments`）与贡献流程见 [参与贡献](https://panda-is-cat.github.io/doc_mcs1/contribute/)；
 - 更新服务器机制类内容后，同步更新对应页的 `last_verified`；
-- 全站页面均开启 Giscus 评论区；`data-repo-id` 已预填，启用需在 GitHub 仓库安装 [giscus 应用](https://github.com/apps/giscus)、开启 Discussions，并把生成的 `data-category-id` 填入 `overrides/partials/comments.html`（详见参与贡献页「评论与讨论（Giscus）」）；
+- 全站页面均开启 Giscus 评论区（评论分类 `General`，repo-id / category-id 已填入 `overrides/partials/comments.html`）；如需更换分类见参与贡献页「更换评论分类 / 重新配置」；
 - 版本大版本更新时，先改 xlsx（运维填版本号），再跑生成脚本。

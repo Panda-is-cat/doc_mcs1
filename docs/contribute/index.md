@@ -123,17 +123,18 @@ comments: true           # 全站页面均开启 Giscus 评论
 
 - 需要 **GitHub 登录**后才能评论；
 - 页面与 Discussion 按 **`pathname`** 关联——改页面路径会丢失评论关联，改动前请想好；
-- 配置位于 `overrides/partials/comments.html`；`data-repo-id` 已填好，`data-category-id` 仍是占位符——**配置完成前页面会显示「评论区即将上线」提示**而不是报错的 Giscus 组件；
-- 每个页面底部都会渲染评论区（全站 `comments: true`），GitHub 侧配置完成后自动变成可用的 Giscus 讨论区。
+- 评论已**全局启用**（全站 `comments: true`）：每个页面底部都是可用的 Giscus 讨论区（评论分类：`General`）；
+- 配置位于 `overrides/partials/comments.html`（`data-repo-id` / `data-category-id` 均已填写）；仓库需保持 Discussions 开启、giscus App 安装有效。
 
-### 启用步骤（维护者操作，需仓库管理员权限）
+### 更换评论分类 / 重新配置
 
-1. 仓库 **Settings → General → Features** 勾选 **Discussions**（注意：本仓库的自动化 token 没有权限开启，必须人工勾选）；
-2. 安装 Giscus GitHub App 并授权本仓库：<https://github.com/apps/giscus>——**「giscus is not installed on this repository」报错就是缺这一步**；
-3. 在 Discussions 建一个分类 `Documentation Comments`；
-4. 打开 <https://giscus.app/zh-CN>，填仓库名与分类，生成配置；
-5. 把生成的 `data-category`、`data-category-id` 填入 `overrides/partials/comments.html`（`data-repo-id` 已预填）；
-6. 提交并部署，评论区即生效。
+1. 确认仓库 Discussions 处于开启状态（Settings → General → Features）；
+2. 确认 [giscus GitHub App](https://github.com/apps/giscus) 仍安装在本仓库——报错「giscus is not installed on this repository」就是它掉了；
+3. 打开 <https://giscus.app/zh-CN>，填仓库名与目标分类，生成配置；
+4. 把生成的 `data-category`、`data-category-id` 替换 `overrides/partials/comments.html` 中的 `giscus_category` / `giscus_category_id` 两处（`data-repo-id` 不用动）；
+5. 提交并部署。
+
+> 若评论区整体消失或报错，优先检查：Discussions 是否被关闭、giscus App 是否被卸载、分类是否被删除。
 
 ### 匿名身份方案（设计说明）
 
