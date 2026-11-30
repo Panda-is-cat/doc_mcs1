@@ -1,0 +1,65 @@
+/* 首页横幅 */
+.banner-hero {
+  border-radius: 0.8rem;
+  overflow: hidden;
+  margin: 0.5rem 0 1.5rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.banner-hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 表格在中文长文本下更好读 */
+.md-typeset table:not([class]) {
+  font-size: 0.74rem;
+}
+
+.md-typeset table:not([class]) th {
+  white-space: nowrap;
+}
+
+/* 信息卡片（必装 / 可选 等标签） */
+.md-typeset .tag-required,
+.md-typeset .tag-optional,
+.md-typeset .tag-server {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  border-radius: 1em;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.6;
+  vertical-align: baseline;
+}
+
+.md-typeset .tag-required {
+  background: rgba(76, 175, 80, 0.18);
+  color: #2e7d32;
+  border: 1px solid rgba(76, 175, 80, 0.45);
+}
+
+.md-typeset .tag-optional {
+  background: rgba(255, 193, 7, 0.16);
+  color: #8a6d1a;
+  border: 1px solid rgba(255, 193, 7, 0.5);
+}
+
+.md-typeset .tag-server {
+  background: rgba(33, 150, 243, 0.14);
+  color: #1565c0;
+  border: 1px solid rgba(33, 150, 243, 0.4);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .tag-required {
+  color: #81c784;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .tag-optional {
+  color: #ffd54f;
+}
+
+[data-md-color-scheme="slate"] .md-typeset .tag-server {
+  color: #64b5f6;
+}
